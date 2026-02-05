@@ -1,0 +1,29 @@
+[
+  {
+    "Id": "00000000-0000-0000-0000-000000000001",
+    "Email": "admin@ecd.local",
+    "PasswordHash": "admin@123",
+    "DisplayName": "System Admin",
+    "Active": true,
+    "Roles": [ "Admin" ],
+    "Permissions": [ "employee.read", "employee.write", "leave.approve", "ticket.manage", "appraisal.manage", "admin.master.manage" ]
+  },
+  {
+    "Id": "00000000-0000-0000-0000-000000000002",
+    "Email": "manager@ecd.local",
+    "PasswordHash": "manager@123",
+    "DisplayName": "Project Manager",
+    "Active": true,
+    "Roles": [ "Manager" ],
+    "Permissions": [ "employee.read", "leave.approve", "task.assign" ]
+  },
+  {
+    "Id": "00000000-0000-0000-0000-000000000003",
+    "Email": "employee@ecd.local",
+    "PasswordHash": "employee@123",
+    "DisplayName": "Employee One",
+    "Active": true,
+    "Roles": [ "Employee" ],
+    "Permissions": [ "employee.read", "leave.apply", "ticket.raise" ]
+  }
+]

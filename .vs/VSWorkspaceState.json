@@ -1,0 +1,15 @@
+{
+  "ExpandedNodes": [
+    "",
+    "\\backend",
+    "\\backend\\EnterpriseDashboard.API",
+    "\\backend\\EnterpriseDashboard.API\\MockData",
+    "\\backend\\EnterpriseDashboard.API\\Modules",
+    "\\backend\\EnterpriseDashboard.API\\Modules\\Auth",
+    "\\backend\\EnterpriseDashboard.API\\obj",
+    "\\backend\\EnterpriseDashboard.API\\obj\\Debug",
+    "\\backend\\EnterpriseDashboard.API\\obj\\Release"
+  ],
+  "SelectedNode": "\\backend\\EnterpriseDashboard.API\\obj",
+  "PreviewInSolutionExplorer": false
+}

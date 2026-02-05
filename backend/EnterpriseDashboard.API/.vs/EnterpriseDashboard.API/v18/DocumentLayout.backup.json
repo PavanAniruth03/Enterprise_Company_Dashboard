@@ -1,0 +1,240 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|c:\\users\\aakasm1\\downloads\\ecd\\backend\\enterprisedashboard.api\\modules\\auth\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|solutionrelative:modules\\auth\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|c:\\users\\aakasm1\\downloads\\ecd\\backend\\enterprisedashboard.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|c:\\users\\aakasm1\\downloads\\ecd\\backend\\enterprisedashboard.api\\properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|solutionrelative:properties\\launchsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|c:\\users\\aakasm1\\downloads\\ecd\\backend\\enterprisedashboard.api\\modules\\auth\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|solutionrelative:modules\\auth\\services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|c:\\users\\aakasm1\\downloads\\ecd\\backend\\enterprisedashboard.api\\modules\\auth\\services\\otpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|solutionrelative:modules\\auth\\services\\otpservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|c:\\users\\aakasm1\\downloads\\ecd\\backend\\enterprisedashboard.api\\modules\\auth\\services\\simplepasswordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|solutionrelative:modules\\auth\\services\\simplepasswordhasher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|c:\\users\\aakasm1\\downloads\\ecd\\backend\\enterprisedashboard.api\\modules\\auth\\dtos\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|solutionrelative:modules\\auth\\dtos\\registerrequest.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|c:\\users\\aakasm1\\downloads\\ecd\\backend\\enterprisedashboard.api\\modules\\auth\\dtos\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|solutionrelative:modules\\auth\\dtos\\loginresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|c:\\users\\aakasm1\\downloads\\ecd\\backend\\enterprisedashboard.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|c:\\users\\aakasm1\\downloads\\ecd\\backend\\enterprisedashboard.api\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|solutionrelative:data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|c:\\users\\aakasm1\\downloads\\ecd\\backend\\enterprisedashboard.api\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|solutionrelative:models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|c:\\users\\aakasm1\\downloads\\ecd\\backend\\enterprisedashboard.api\\mockdata\\users.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|solutionrelative:mockdata\\users.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|c:\\users\\aakasm1\\downloads\\ecd\\backend\\enterprisedashboard.api\\modules\\auth\\authorization\\permissionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A24C3381-3542-9DE4-91CE-4F15CB504C50}|EnterpriseDashboard.API.csproj|solutionrelative:modules\\auth\\authorization\\permissionhandler.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 10,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OtpService.cs",
+              "DocumentMoniker": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\Modules\\Auth\\Services\\OtpService.cs",
+              "RelativeDocumentMoniker": "Modules\\Auth\\Services\\OtpService.cs",
+              "ToolTip": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\Modules\\Auth\\Services\\OtpService.cs",
+              "RelativeToolTip": "Modules\\Auth\\Services\\OtpService.cs",
+              "ViewState": "AgIAADkAAAAwMzMzMzMRwE0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T10:44:11.582Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "RegisterRequest.cs",
+              "DocumentMoniker": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\Modules\\Auth\\DTOs\\RegisterRequest.cs",
+              "RelativeDocumentMoniker": "Modules\\Auth\\DTOs\\RegisterRequest.cs",
+              "ToolTip": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\Modules\\Auth\\DTOs\\RegisterRequest.cs",
+              "RelativeToolTip": "Modules\\Auth\\DTOs\\RegisterRequest.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T07:36:00.621Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LoginResponse.cs",
+              "DocumentMoniker": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\Modules\\Auth\\DTOs\\LoginResponse.cs",
+              "RelativeDocumentMoniker": "Modules\\Auth\\DTOs\\LoginResponse.cs",
+              "ToolTip": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\Modules\\Auth\\DTOs\\LoginResponse.cs",
+              "RelativeToolTip": "Modules\\Auth\\DTOs\\LoginResponse.cs",
+              "ViewState": "AgIAAAkAAABAAwAAAAAQwAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T07:09:23.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\Modules\\Auth\\Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "Modules\\Auth\\Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\Modules\\Auth\\Services\\AuthService.cs",
+              "RelativeToolTip": "Modules\\Auth\\Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T06:57:09.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "SimplePasswordHasher.cs",
+              "DocumentMoniker": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\Modules\\Auth\\Services\\SimplePasswordHasher.cs",
+              "RelativeDocumentMoniker": "Modules\\Auth\\Services\\SimplePasswordHasher.cs",
+              "ToolTip": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\Modules\\Auth\\Services\\SimplePasswordHasher.cs",
+              "RelativeToolTip": "Modules\\Auth\\Services\\SimplePasswordHasher.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-05T06:56:28.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-04T13:26:48.264Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T13:30:19.888Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\Models\\User.cs",
+              "RelativeDocumentMoniker": "Models\\User.cs",
+              "ToolTip": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\Models\\User.cs",
+              "RelativeToolTip": "Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-04T13:29:56.689Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\Modules\\Auth\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Modules\\Auth\\Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\Modules\\Auth\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Modules\\Auth\\Controllers\\AuthController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAABWAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T08:09:51.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "launchSettings.json",
+              "DocumentMoniker": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\Properties\\launchSettings.json",
+              "RelativeDocumentMoniker": "Properties\\launchSettings.json",
+              "ToolTip": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\Properties\\launchSettings.json",
+              "RelativeToolTip": "Properties\\launchSettings.json",
+              "ViewState": "AgIAAAYAAACgZWZmZmYEwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-29T07:15:36.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "users.json",
+              "DocumentMoniker": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\MockData\\users.json",
+              "RelativeDocumentMoniker": "MockData\\users.json",
+              "ToolTip": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\MockData\\users.json",
+              "RelativeToolTip": "MockData\\users.json",
+              "ViewState": "AgIAAA0AAAAAz8zMzMwnwBEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-01-29T07:02:15.997Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAEQAAADAMjMzM/MmwAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-28T11:47:34.863Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "PermissionHandler.cs",
+              "DocumentMoniker": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\Modules\\Auth\\Authorization\\PermissionHandler.cs",
+              "RelativeDocumentMoniker": "Modules\\Auth\\Authorization\\PermissionHandler.cs",
+              "ToolTip": "C:\\Users\\aakasm1\\Downloads\\ECD\\backend\\EnterpriseDashboard.API\\Modules\\Auth\\Authorization\\PermissionHandler.cs",
+              "RelativeToolTip": "Modules\\Auth\\Authorization\\PermissionHandler.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-29T07:15:59.091Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
